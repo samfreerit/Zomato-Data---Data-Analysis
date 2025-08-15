@@ -19,6 +19,7 @@ The goal is to:
 
 
 - ⭐ Analyze rating trends and their influencing factors
+  
 
   🛠 Technologies Used:
 
@@ -35,6 +36,7 @@ Technology	Purpose:
 - 🎨 Seaborn	Beautiful statistical plots
 
 - 📓 Jupyter Notebook	Interactive analysis
+
 
 
   📂 Project Workflow
@@ -74,6 +76,7 @@ Technology	Purpose:
 5.🎯 Business Value
 
 - Helps Zomato and restaurant owners strategically price menus, target specific cuisines, and focus on customer experience to improve ratings.
+
 
 📸 Sample Visualizations
 
